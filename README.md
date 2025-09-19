@@ -1,6 +1,4 @@
-# Event Management for Association FARHA
 
-![Association FARHA](screenshots/homePage.png)
 
 ## Description
 This project is a PHP-based web application designed to manage event reservations for the "Association FARHA." It allows users to browse, filter, and book event tickets while managing their profiles.
@@ -34,25 +32,5 @@ This project is a PHP-based web application designed to manage event reservation
 │── scripts.js         # JavaScript functions
 │── /images/           # Event images
 ```
-
-## Installation & Setup
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/abdelhaymallouli/Event-management-of-a-cultural-association.git
-   ```
-2. Start a local server (XAMPP recommended) and create a MySQL database named `farhaevents`.
-3. Import the provided SQL file into MySQL.
-4. Configure the database connection in `config.php`.
-5. Run the project by opening `index.php` in a web browser.
-
-## Screenshots
-![Association FARHA](screenshots/detailsPage.png)
-
-![Association FARHA](screenshots/Profile.png)
-
-
-
-## Contributing
-Feel free to submit issues and pull requests to improve the project.
 
 
