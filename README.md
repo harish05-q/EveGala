@@ -1,7 +1,7 @@
 
 
 ## Description
-This project is a PHP-based web application designed to manage event reservations for the "Association FARHA." It allows users to browse, filter, and book event tickets while managing their profiles.
+This project is a PHP-based web application designed to manage event reservations for events. It allows users to browse, filter, and book event tickets while managing their profiles.
 
 ## Features
 - **Event Listing**: Users can search and filter events.
